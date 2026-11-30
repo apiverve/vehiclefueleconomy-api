@@ -4,6 +4,6 @@ require_relative "apiverve_vehiclefueleconomy/client"
 
 module APIVerve
   module Vehiclefueleconomy
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
