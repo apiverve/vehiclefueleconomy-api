@@ -19,8 +19,7 @@ async function callVehicleFuelEconomyAPI() {
             model: &#x27;Model 3&#x27;,
             year: 2024,
             fuelType: &#x27;electric&#x27;,
-            limit: 20,
-            page: 1
+            limit: 20
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

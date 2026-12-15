@@ -35,8 +35,7 @@ async function callVehicleFuelEconomyAPI() {
             model: 'Model 3',
             year: 2024,
             fuelType: 'electric',
-            limit: 20,
-            page: 1
+            limit: 20
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/vehiclefueleconomy?${params}`, {
@@ -59,7 +58,7 @@ callVehicleFuelEconomyAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/vehiclefueleconomy?make=Tesla&model=Model%203&year=2024&fuelType=electric&limit=20&page=1" \
+curl -X GET "https://api.apiverve.com/v1/vehiclefueleconomy?make=Tesla&model=Model%203&year=2024&fuelType=electric&limit=20" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 

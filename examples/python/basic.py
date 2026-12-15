@@ -18,7 +18,7 @@ def call_vehiclefueleconomy_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;make&#x27;: &#x27;Tesla&#x27;, &#x27;model&#x27;: &#x27;Model 3&#x27;, &#x27;year&#x27;: 2024, &#x27;fuelType&#x27;: &#x27;electric&#x27;, &#x27;limit&#x27;: 20, &#x27;page&#x27;: 1}
+        params &#x3D; {&#x27;make&#x27;: &#x27;Tesla&#x27;, &#x27;model&#x27;: &#x27;Model 3&#x27;, &#x27;year&#x27;: 2024, &#x27;fuelType&#x27;: &#x27;electric&#x27;, &#x27;limit&#x27;: 20}
 
         headers = {
             'x-api-key': API_KEY

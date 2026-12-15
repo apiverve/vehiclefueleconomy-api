@@ -19,7 +19,6 @@ public class BasicExample {
         parameters.put(&quot;year&quot;, 2024);
         parameters.put(&quot;fuelType&quot;, &quot;electric&quot;);
         parameters.put(&quot;limit&quot;, 20);
-        parameters.put(&quot;page&quot;, 1);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

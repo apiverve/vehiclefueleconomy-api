@@ -65,7 +65,7 @@ paths:
           schema:
             type: integer
           required: false
-          description: Vehicles per page, 1-50
+          description: Vehicles per page, 1-50; free plans get up to 5
           example: 20
         - name: page
           in: query
