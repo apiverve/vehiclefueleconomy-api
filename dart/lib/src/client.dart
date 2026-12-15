@@ -53,7 +53,7 @@ final _formatPatterns = {
 /// * [model] - Model name or the start of it, for example Camry or Model 3. Either make or model is required [maxLength: 60]
 /// * [year] - Model year, 1984 or later [min: 1984, max: 2030]
 /// * [fuelType] - Only vehicles with this powertrain
-/// * [limit] - Vehicles per page, 1-50 [min: 1, max: 50]
+/// * [limit] - Vehicles per page, 1-50; free plans get up to 5 [min: 1, max: 50]
 /// * [page] - Page of results to return, starting at 1 [min: 1]
 class VehiclefueleconomyClient {
   final String apiKey;
