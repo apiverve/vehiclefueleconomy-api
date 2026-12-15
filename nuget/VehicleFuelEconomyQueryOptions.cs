@@ -35,7 +35,7 @@ namespace APIVerve.API.VehicleFuelEconomy
         public string FuelType { get; set; }
 
         /// <summary>
-        /// Vehicles per page, 1-50
+        /// Vehicles per page, 1-50; free plans get up to 5
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
